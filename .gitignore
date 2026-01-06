@@ -1,0 +1,16 @@
+# Ignore all CSV by default
+*.csv
+
+# Keep only sample daily files (YYYYMMDD pattern) in data_sample
+!data_sample/
+!data_sample/DATA*.csv
+
+# Ignore raw data folder
+data/
+
+# Ignore IDE / system files
+.vs/
+*.suo
+Thumbs.db
+.DS_Store
+~$*.docx
